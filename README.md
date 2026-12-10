@@ -1,0 +1,2 @@
+# kimnayeon
+introduce myself 
